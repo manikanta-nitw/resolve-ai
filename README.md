@@ -54,6 +54,22 @@ In a [separate Windows lab](docs/windows-lab.md), six concurrent requests return
 
 That lab uses a different schema, a five-feature model and a separate test suite. Its 120 regression checks and six-session test are documented as companion results. This repository’s runnable implementation uses the two-feature forecast and two-worker test linked above.
 
+## Run the Streamlit edition
+
+The [Streamlit app](streamlit_demo/app.py) runs the same seven-case LangGraph investigation and recomputes the two-feature forecast. Each visitor gets a session-only simulation. Approvals disappear when the session resets. Use the Docker lab below for database-backed settlement.
+
+From the repository root in a Python 3.12 virtual environment, run
+
+```sh
+python -m pip install -r streamlit_demo/requirements.txt
+python streamlit_demo/check.py
+python -m streamlit run streamlit_demo/app.py
+```
+
+For Streamlit Community Cloud, choose branch `main` and entrypoint `streamlit_demo/app.py`. No secrets are needed. Leave `RESOLVE_API_KEY` unset.
+
+[Add the modular Windows lab from VS Code](docs/windows-upload.md)
+
 ## Run locally
 
 From a clone with Docker Compose installed, start the simulation on port 8000.
