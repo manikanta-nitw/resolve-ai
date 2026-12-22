@@ -25,4 +25,6 @@ jobs:
       - run: python -m unittest -v
       - run: python resolve.py
       - run: python trace.py
+      - run: python baseline.py
+      - run: python triage.py
       - run: docker compose run --build --rm lab python trace.py

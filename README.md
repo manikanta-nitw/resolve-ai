@@ -6,6 +6,12 @@ An experiment in reconciling delayed and repeated payment events. Start with the
 
 [Walkthrough](DAY1.md) · [Posting rules](resolve.py) · [Schema](schema.sql) · [Tests](test_resolve.py) · [CI runs](../../actions)
 
+## Day 2 · Will a confirmation arrive by 180 seconds?
+
+Run `python triage.py` with Python 3.12. Compare a constant prediction, a trained logistic model and a shuffled control. This separate simulation tests the value of provider health readings. It has no ledger access.
+
+[Step-by-step experiment](DAY2.md) · [Training code](triage.py) · [Day 1 waiting cohort](baseline.py) · [Leakage tests](test_triage.py)
+
 ## Follow $500 through the system
 
 | Simulated time | Information available | New credits | Wallet |
@@ -66,4 +72,4 @@ flowchart TD
 
 ## Boundaries
 
-Day 1 implements the deterministic baseline. Predictive triage, AI investigation and an approval interface are future work. The simulator assumes trusted provider snapshots, one complete USD settlement per deposit and no refunds, reversals or partial payments. A later conflict does not undo a posted deposit. A separate review process would be required. The demo credential is local only.
+Day 1 implements the deterministic baseline. Day 2 adds an offline predictive experiment. Live triage, AI investigation and an approval interface are future work. The simulator assumes trusted provider snapshots, one complete USD settlement per deposit and no refunds, reversals or partial payments. A later conflict does not undo a posted deposit. A separate review process would be required. The demo credential is local only.

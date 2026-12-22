@@ -4,6 +4,7 @@ import unittest
 from concurrent.futures import ThreadPoolExecutor
 from uuid import uuid4
 
+from baseline import measure
 from resolve import connect, generate, replay, setup
 
 
@@ -85,6 +86,7 @@ class ReplayTest(unittest.TestCase):
 
     def test_batch(self):
         generate(self.db, 10000, 42)
+        self.assertEqual(measure(self.db), (1177, 575))
         self.assertEqual(len(replay(self.db, 60)), self.db.execute(
             "SELECT count(*) FROM truth WHERE scenario IN ('normal','duplicate','out_of_order')"
         ).fetchone()[0])
