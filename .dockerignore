@@ -1,0 +1,6 @@
+*
+!*.py
+!app.js
+!index.html
+!schema.sql
+!requirements.txt
