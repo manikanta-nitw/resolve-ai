@@ -4,3 +4,9 @@ __pycache__/
 *.pyc
 *.csv
 .pgdata/
+Resolve-AI.html
+Resolve-AI.webm
+videos/
+*-queue.png
+*-phone.png
+*-conflict.png
