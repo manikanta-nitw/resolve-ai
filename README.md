@@ -2,11 +2,11 @@
 
 ![Resolve AI by Manikanta Mommileti. Two fictional receipts for the same deposit show $360.00 at 25 seconds and $360.01 at 135 seconds.](docs/media/cover.png)
 
-**[Launch live demo](https://resolve-ai-manikanta.awakebuffalo64.chatgpt.site/)**　·　**[Try the one-cent case](https://resolve-ai-manikanta.awakebuffalo64.chatgpt.site/console.html)**　·　[Offline replay](docs/replay/open-me.html)　·　**[Watch the 1m 56s demo](https://resolve-ai-manikanta.awakebuffalo64.chatgpt.site/walkthrough.mp4)**　·　[Run locally](#run-locally)　·　[Engineering notes](GUIDE.md)
+**[Open Streamlit lab](https://resolve-ai-manikanta.streamlit.app/)**　·　**[Payment stories](https://resolve-ai-manikanta.awakebuffalo64.chatgpt.site/)**　·　**[Try the one-cent case](https://resolve-ai-manikanta.awakebuffalo64.chatgpt.site/console.html)**　·　[Offline replay](docs/replay/open-me.html)　·　**[Watch the 1m 56s demo](https://resolve-ai-manikanta.awakebuffalo64.chatgpt.site/walkthrough.mp4)**　·　[Run locally](#run-locally)　·　[Engineering notes](GUIDE.md)
 
 A customer asks, **“The bank says settled. Where’s my money?”** Resolve AI reconstructs the evidence available at that instant, estimates whether a missing confirmation will arrive, and leaves the credit decision with a human reviewer. All payments are fictional.
 
-> **Start in your browser.** [Payment stories](https://resolve-ai-manikanta.awakebuffalo64.chatgpt.site/) shows the companion lab’s six scenarios. [Review console](https://resolve-ai-manikanta.awakebuffalo64.chatgpt.site/console.html) opens this repository’s seven-case replay. The replay uses precomputed decisions and resets on refresh. The Docker version runs the graph and verifies writes in PostgreSQL.
+> **Start in [Streamlit](https://resolve-ai-manikanta.streamlit.app/).** Run the investigation graph on seven cases and compare two approval histories. Credits stay within your session. [Payment stories](https://resolve-ai-manikanta.awakebuffalo64.chatgpt.site/) shows the companion lab’s six scenarios. [Review console](https://resolve-ai-manikanta.awakebuffalo64.chatgpt.site/console.html) opens this repository’s seven-case replay. The replay uses precomputed decisions and resets on refresh. The Docker version runs the graph and verifies writes in PostgreSQL.
 
 ## 01　The one-cent experiment
 
