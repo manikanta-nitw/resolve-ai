@@ -1,0 +1,168 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Resolve AI — Manikanta Mommileti</title>
+<style>
+:root{--hot:#f34b18;--ink:#191916;--line:#cecec5;--paper:#f8f8f2;color:var(--ink);background:var(--paper);font:16px "Liberation Sans",Arial,sans-serif}
+*{box-sizing:border-box}body{width:min(90%,1380px);margin:auto}button,a,summary{font:inherit;color:inherit;text-decoration:none;cursor:pointer}button{background:none;border:0;padding:0}button:hover,a:hover,summary:hover{color:#b4330c}button:focus-visible,a:focus-visible,summary:focus-visible,#coin:focus-visible{outline:3px solid #d34313;outline-offset:3px}
+header,nav,.row,footer,.actions,.caption,.line,.pill,.switch{display:flex;align-items:center;gap:20px}header,.row,footer,.line{justify-content:space-between}header{height:79px;border-bottom:1px solid var(--line)}.brand{font-size:30px;font-weight:800;letter-spacing:-2.4px}.hot,.brand span{color:var(--hot)}nav{gap:34px}nav button{font-size:15px;color:#595951}nav .on{color:#151511;font-weight:bold}nav .on:before,.dot:before{content:"";display:inline-block;background:var(--hot);width:8px;height:8px;border-radius:50%;margin-right:8px;vertical-align:2px}
+small,.mono,.over,summary,.tag,.caption{font:12px/1.5 'Liberation Mono',Arial;letter-spacing:.06em;text-transform:uppercase}.over{font-weight:bold}.pill,.btn{border-radius:40px;border:1px solid var(--ink);padding:13px 21px;font-weight:500;font-size:15px;display:inline-flex;align-items:center;gap:22px;justify-content:center}.pill:hover,.btn:hover{background:#ebeae1;color:var(--ink)}.dark,.primary{background:var(--ink);color:white}.dark:hover,.primary:hover{background:#bd3608;color:white;border-color:#bd3608}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:2%;align-items:center;padding:26px 0 30px}.copy{padding:10px 0}.over{display:flex;gap:13px;align-items:center}.over:before{content:'';height:2px;width:30px;background:var(--hot)}h1,h2,h3,p,figure{margin:0}h1{font-size:clamp(65px,7.75vw,120px);letter-spacing:-.084em;line-height:.9;margin:25px 0}h1 span{color:var(--hot)}h2{font-size:clamp(26px,2.6vw,42px);line-height:1.07;letter-spacing:-.06em}p{font-size:17px;line-height:1.5;color:#53534a;margin:10px 0 0;max-width:46ch}.actions{margin-top:24px;flex-wrap:wrap}.more{border-bottom:1px solid;padding:4px 0;font-size:15px}.hero{position:relative;min-width:0}#coin{display:block;width:100%;touch-action:pan-y;cursor:grab}#coin:active{cursor:grabbing}.stamp{position:absolute;top:0;right:1%;text-align:right;pointer-events:none}.stamp b{display:block;font-size:clamp(23px,2.2vw,34px);letter-spacing:-.06em}.caption{color:#535349;justify-content:center;font-size:11px;gap:14px}.caption button{border:1px solid #aaa99e;border-radius:20px;padding:6px 12px;font-weight:bold}
+.journey{display:grid;grid-template-columns:repeat(3,1fr) auto;gap:18px;align-items:center;background:var(--ink);color:white;padding:22px 28px;border-radius:16px}.step{display:flex;gap:14px;align-items:center}.step i{display:grid;place-items:center;border-radius:50%;width:36px;height:36px;background:#373733;color:#ddd;font:14px "Liberation Sans",Arial;flex:none}.step.active i{background:var(--hot);color:white}.step.done i{background:#e7f7c8;color:#24271b}.step b{display:block;font-size:17px;margin-top:3px;letter-spacing:-.4px}.step small{color:#c0c0b6;font-size:11px}.switch{gap:0;background:#32322e;border-radius:40px;padding:4px}.switch button{border-radius:30px;padding:10px 17px;font-size:14px;color:#eee}.switch .on{background:var(--paper);color:var(--ink)}
+.section{margin:33px 0 16px}.section h2{font-size:26px;letter-spacing:-1.25px}.list{display:grid;grid-template-columns:repeat(6,1fr);gap:9px}.choice{border:1px solid var(--line);text-align:left;border-radius:13px;padding:15px;transition:transform .18s}.choice:hover{transform:translateY(-3px);border-color:var(--ink)}.choice.on{background:#ffe7d9;border-color:#f34b18;color:#201914}.choice .row{gap:6px;margin-bottom:16px}.choice.on svg{color:#d53b09}.choice b{display:block;letter-spacing:-.5px;font-size:16px}.choice em{display:block;font-size:14px;color:#5c5c54;font-style:normal;margin-top:6px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;border-block:1px solid var(--line);padding:25px 0;margin:30px 0}.stats strong{display:block;font-size:32px;letter-spacing:-.06em;margin-top:5px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:24px}.pad,details{border:1px solid var(--line);padding:26px;border-radius:15px}details{margin-top:18px;padding:18px 22px}summary{font-weight:bold}.line{border-bottom:1px solid var(--line);padding:12px 0;overflow-wrap:anywhere}.line b{text-align:right}.pad h2{margin:16px 0}.intro{margin:48px 0 35px}.intro h1{font-size:clamp(50px,6vw,90px)}.bar{height:7px;background:#e8e7de}.bar i{display:block;background:var(--hot);height:100%}footer{font-size:13px;color:#636359;padding:30px 0;flex-wrap:wrap}dialog{background:var(--paper);max-width:min(94vw,540px);border:none;padding:28px;border-radius:19px}dialog::backdrop{background:#16161299}dialog p{margin:18px 0 22px}li{line-height:1.7}
+@media(max-width:1050px){.list{grid-template-columns:repeat(3,1fr)}.journey{padding:18px;gap:9px}.step{gap:8px}.step b{font-size:14px}.grid{grid-template-columns:1fr 1fr}body{width:93%}.switch button{padding:9px 12px}.caption{font-size:10px}.stamp b{font-size:22px}header{gap:8px}nav{gap:16px}.actions{gap:13px}}
+@media(max-width:770px){header{height:auto;padding:14px 0;flex-wrap:wrap}nav{order:3;width:100%;justify-content:space-between;padding-top:9px}nav button{font-size:14px}body{width:91%}.brand{font-size:26px}.pill{padding:9px 14px;gap:6px;font-size:13px}.grid,.pair{grid-template-columns:1fr;gap:15px}.grid{padding:15px 0}.grid h1{font-size:clamp(55px,14vw,78px);margin:16px 0}.copy{padding:0}.actions{margin-top:15px}.actions .btn{padding:12px 14px;font-size:14px}.hero{max-width:430px;width:100%;margin:auto}.stamp small{font-size:9px}.stamp b{font-size:20px}.journey{grid-template-columns:repeat(3,1fr);padding:14px 10px;gap:9px}.step{display:block;text-align:center}.step i{margin:0 auto 4px;width:26px;height:26px}.step small{font-size:10px}.step b{font-size:13px}.switch{grid-column:1/-1;justify-self:center}.switch button{padding:8px 26px}.list,.stats{grid-template-columns:1fr 1fr}.section{align-items:start;gap:6px;flex-direction:column}.section h2{font-size:23px}.choice{padding:11px}.choice b{font-size:15px}.choice .row{margin-bottom:9px}.intro{flex-wrap:wrap;margin:22px 0}.pad{padding:18px}.line{font-size:14px}p{font-size:15px}.caption{gap:6px;font-size:9px}.over{font-size:11px}.hero #coin{max-height:285px;object-fit:contain}.stats small{font-size:10px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<header><a class="brand" href="">Resolve<span>AI.</span></a><nav></nav><a class="pill" id="console" href="/brief">Review console →</a></header>
+<main id="main" aria-live="polite"></main>
+<footer><span>Manikanta Mommileti · NIT Warangal</span><span id="mode" class="dot">Local simulation · Fictional USD deposits</span></footer>
+<dialog id="help"><small>Evidence / Local rules</small><h2>Why this decision?</h2><p id="explanation"></p><button class="btn dark" onclick="this.closest('dialog').close()">Got it</button></dialog>
+<script>
+
+const $=s=>document.querySelector(s),esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;'),usd=n=>(n/100).toLocaleString('en-US',{style:'currency',currency:'USD'}),num=n=>Number(n).toLocaleString('en-US')
+const icons=['<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>','<path d="M4 6h16v12H4zM4 7l8 6 8-6M2 2l20 20"/>','<rect x="8" y="8" width="13" height="13" rx="3"/><path d="M15 5V3H3v12h2"/>','<path d="M4 9h16M4 15h16M7 20 17 4"/>','<path d="M3 7h17l-4-4M21 17H4l4 4"/>','<circle cx="12" cy="12" r="9"/><path d="m7 12 3 3 7-7"/>','<path d="M6 4v16l14-8z" fill="currentColor"/>','<path d="m9 6 6 6-6 6"/>']
+const icon=i=>'<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round">'+icons[i]+'</svg>'
+const cases=[['DELAYED_CONFIRMATION','Late confirmation','#e3dcff','#6043c4'],['MISSING_WEBHOOK','No confirmation','#ffedd0','#99520a'],['DUPLICATE_EVENT','Two confirmations','#dcecff','#255db3'],['AMOUNT_MISMATCH','Wrong amount','#ffe2e8','#ab3149'],['OUT_OF_ORDER','Mixed-up updates','#d5f5f5','#137078'],['NORMAL','Smooth payment','#d9f7e7','#127353']]
+const words={
+WAIT:['Waiting for the bank','We haven’t seen a payment confirmation yet. The money stays out of the wallet until we have proof.','Waiting',0],
+PENDING_HUMAN_APPROVAL:['The payment checks out','The amount matches the bank’s message. A person still needs to review it before the wallet can be credited.','Review needed',5],
+MANUAL_REVIEW:['The amounts don’t match','The bank and the deposit record disagree. A person needs to check the difference before money moves.','Check amount',3],
+DUPLICATE_DETECTED:['Two messages, one payment','We spotted repeated confirmations. The system flags this case so the same payment doesn’t get counted twice.','Duplicate',2],
+ESCALATE:['Still no confirmation','Three minutes have passed. A support specialist should check with the payment provider.','Get help',1],
+ALREADY_CREDITED:['Already in the wallet','The ledger already records this credit. No second credit is needed.','Recorded',5]}
+let tab=0,index=0,time=60,seq=0,timer,playing=false,samples=[],stats
+const tabs=['Payments','Ledger','Performance']
+const offline=location.protocol==='file:'
+if(offline){
+ $('#mode').textContent='Offline preview · Illustrative data'
+ $('#console').outerHTML='<small class="dot">Offline demo</small>'
+}
+function demo(url){
+ const demoCases=cases.map(([scenario],i)=>({scenario,transaction_id:'DEMO-0'+(i+1),amount_cents:[466707,32398,370431,458686,259254,423871][i]}))
+ if(url==='/lab/samples')return {cases:demoCases}
+ if(url==='/dashboard')return {total_transactions:10000,payment_events:2961,pending_approvals:0,ledger_credits:1}
+ if(url==='/ledger/summary')return {ledger_status:'BALANCED',total_credits:1,total_credited_usd:4634.83,total_ledger_entries:2,net_balance_cents:0,unbalanced_transactions:0}
+ if(url.startsWith('/audit-logs'))return {logs:[{action:'Example credit',transaction_id:'DEMO-007'}]}
+ if(url==='/model/metrics')return {model:'Logistic Regression',accuracy:.7113,precision:.7184,recall:.7398,f1_score:.7289,roc_auc:.7823,brier_score:.1907}
+ if(url==='/lab/latest-benchmark')return {file:'Step 19 · saved result',summary:{passed:120,total:120,median_ms:21.47,p95_ms:30.17,ledger_balanced:true,ledger_summary_unchanged:true}}
+ if(url.startsWith('/reconciliation'))return {total_investigated:2805,decisions:{READY_FOR_CREDIT:2278,DUPLICATE_DETECTED:203,ESCALATE:174,MANUAL_REVIEW:150}}
+ const value=demoCases[index].amount_cents
+ const events=[[[131]],[],[[11],[32]],[[22,value+2000]],[[8],[26,value,'PENDING']],[[15]]][index].filter(([s])=>s<=time).map(([arrival_seconds,amount_cents=value,event_status='SETTLED'])=>({arrival_seconds,amount_cents,event_status}))
+ const ok='PENDING_HUMAN_APPROVAL'
+ const decision=[time===60?'WAIT':ok,time===60?'WAIT':'ESCALATE','DUPLICATE_DETECTED','MANUAL_REVIEW',ok,ok][index]
+ if(url.startsWith('/lab/brief'))return {summary:words[decision][1],evidence:events.map(e=>'At '+e.arrival_seconds+'s, '+e.event_status.toLowerCase()+' for '+usd(e.amount_cents)+'.'),next_step:'This is a simulated example.'}
+ return {result:{decision,payment_events:events,already_credited:false,investigation_trace:['Read the deposit','Check the messages available at '+time+' seconds','Check the wallet','Apply the payment rules'],ml_prediction:decision==='WAIT'?{confidence_percentage:85.01,recommendation:'MONITOR'}:null}}
+}
+async function api(url,body){if(offline)return demo(url);const r=await fetch(url,body?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)}:{});if(!r.ok)throw Error('Request failed ('+r.status+')');return r.json()}
+const line=(k,v)=>'<div class="line"><span>'+esc(k)+'</span><b>'+esc(v)+'</b></div>'
+const cards=a=>'<div class="stats">'+a.map(([k,v])=>'<div class="panel"><small>'+esc(k)+'</small><strong>'+esc(v)+'</strong></div>').join('')+'</div>'
+const intro=(title,desc,button)=>'<div class="row intro"><div><h1>'+title+'</h1><p>'+desc+'</p></div>'+button+'</div>'
+function coin(){
+ const c=$('#coin'),toggle=$('#spin'),{sin,cos,PI}=Math
+ let running=!matchMedia('(prefers-reduced-motion: reduce)').matches,drag=null,angle=-.46,phase=0,last=0,raf
+ const dots=[]
+ const pixels="0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000011100000000000000000000000000000000000000000000000000000000000000000000011110000000000000000000111111000000000000000000000000000000000000000000000000000000000000000111111111110000000000000001111111000000000000000000000000000000000000000000000000000000000000111111111111110000000000000011111111100000000000000000000000000000000000000000000000000000000011111111111111111000000000001111111111100000000000000000000000000000000000000000000000000000001111111111111111111000000000011111111111000000000000000000000000000000000000000000000000000000111111111111111111110000000000111111111111000000000000000000000000000000000000000000000000000001111111111111111111110000000001111111111111000000000000000000000000000000000000000000000000000111111111111111111111110000000011111111111110000000000000000000000000000000000000000000000000001111111111111111111111100000000001111111111100000000000000000000000000000000000000000000000000011111111111111111111111000000000000111111111100000000000000000000000000000000000000000000000001111111110000001111111111000000000000111111111000000000000000000000000000000000000000000000000011111111000000001111111110000000000000111111110000000000000000000000000000000000000000000000000111111100000000011111111100000000000000111111100000000000000000000000000000000000000000000000001111111000000000011111111100000000000001111111100000000000000000000000000000000000000000000000011111110000000000111111111000000000000011111111000000000000000000000000000000000000000000000000111111000000000000111111110000000000000111111110000000000000000000000000000000000000000000111111111111111111111111111111111111111111111111111111111100000000000000000000000000000000000001111111111111111111111111111111111111111111111111111111111000000000000000000000000000000000000011111111111111111111111111111111111111111111111111111111110000000000000000000000000000000000000111111111111111111111111111111111111111111111111111111111100000000000000000000000000000000000000000011111110000000000001111111100000000000011111111000000000000000000000000000000000000000000000000111111100000000000011111111100000000000111111100000000000000000000000000000000000000000000000001111111100000000000111111111000000000001111111000000000000000000000000000000000000000000000000011111111000000000001111111110000000000011111110000000000000000000000000000000000000000000000000111111111100000000001111111110000000001111111100000000000000000000000000000000000000000000000000111111111110000000011111111110000000111111111000000000000000000000000000000000000000000000000001111111111110000000111111111110000011111111110000000000000000000000000000000000000000000000000011111111111100000000111111111111111111111111000000000000000000000000000000000000000000000000000011111111111000000001111111111111111111111110000000000000000000000000000000000000000000000000000111111111110000000001111111111111111111111000000000000000000000000000000000000000000000000000000111111111000000000011111111111111111111110000000000000000000000000000000000000000000000000000000111111110000000000011111111111111111111000000000000000000000000000000000000000000000000000000000011111100000000000011111111111111111100000000000000000000000000000000000000000000000000000000000001111000000000000011111111111111110000000000000000000000000000000000000000000000000000000000000000110000000000000001111111111111000000000000000000000000000000000000000000000000000000000000000000000000000000000000111111110000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"
+ for(let i=-47;i<=47;i++)for(let j=-47;j<=47;j++){
+  const x=i/47,y=j/47,r=Math.hypot(x,y)
+  if(r>1)continue
+  const mark=pixels[(i+47)*95+j+47]==="1"
+  dots.push([x,y,mark?.18:.112,mark?2:r>.87?1:0])
+ }
+ for(let j=0;j<205;j++)for(let k=-5;k<=5;k++)dots.push([cos(j*2*PI/205),sin(j*2*PI/205),k*.022,3])
+ function paint(){
+ const a=angle+.22*sin(phase),b=.16*cos(phase),sa=sin(a),ca=cos(a),sb=sin(b),cb=cos(b)
+ const depth=Array.from({length:121},()=>[])
+ for(const [x,y,z,k] of dots){
+  const u=x*ca+z*sa,v=z*ca-x*sa,w=y*sb+v*cb
+  depth[Math.floor(60+w*56)].push([(u*348),(y*cb-v*sb)*348,k])
+ }
+ const paths=['','','','']
+ for(const layer of depth)for(const [x,y,k] of layer)paths[k]+='M'+Math.round(x)+' '+Math.round(y)+'h.1'
+ const t=phase*.7+.46
+ c.innerHTML=`<defs><pattern id="dots" width="48" height="48" patternUnits="userSpaceOnUse"><circle cx="24" cy="24" r="1.8" fill="#cacabe"/></pattern></defs>
+ <rect width="1200" height="900" fill="url(#dots)"/>
+ <g transform="translate(595 453) rotate(-16)">
+ <ellipse rx="553" ry="162" transform="rotate(-9)" stroke="#949485" fill="none" stroke-width="2"/>
+ <ellipse rx="${344*ca}" ry="344" fill="#f8f8f2"/>
+ ${[0,3,1,2].map(k=>'<path stroke="'+['#c7c7b8','#1c1c17','#f34b18','#24241e'][k]+'" stroke-width="'+[2.9,5.9,8.5,5.1][k]+'" stroke-linecap="round" d="'+paths[k]+'"/>').join('')}
+ <g transform="rotate(-9)"><path d="M553 0A553 162 0 0 1 -553 0" fill="none" stroke="#939381" stroke-width="2"/><circle cx="${553*cos(t)}" cy="${162*sin(t)}" r="17" fill="#f34b18"/></g></g>`
+ }
+ function animate(t){if(!c.isConnected||!running)return;if(!drag&&t-last>60&&c.getBoundingClientRect().bottom>0){phase+=.022;paint();last=t}raf=requestAnimationFrame(animate)}
+ function sync(){cancelAnimationFrame(raf);toggle.textContent=running?'Pause':'Play';paint();if(running)raf=requestAnimationFrame(animate)}
+ toggle.onclick=()=>{running=!running;sync()}
+ c.onpointerdown=e=>{drag=[e.clientX,angle];c.setPointerCapture(e.pointerId)}
+ c.onpointermove=e=>{if(drag){angle=Math.max(-1.3,Math.min(1.3,drag[1]+(e.clientX-drag[0])*.009));paint()}}
+ c.onlostpointercapture=()=>drag=null
+ c.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();angle=Math.max(-1.3,Math.min(1.3,angle+(e.key==='ArrowLeft'?-.1:.1)));paint()}}
+ sync()
+}
+function story(r,c){
+ const w=words[r.decision]||['Check the records','A person needs to review this case.','Review',3],events=r.payment_events,forecast=r.ml_prediction
+ const list=cases.map(([key,title],i)=>`<button data-case="${i}" aria-pressed="${index===i}" class="choice ${index===i?'on':''}"><span class="row"><small>0${i+1}</small>${icon(i)}</span><b>${title}</b><em>${usd(samples.find(x=>x.scenario===key).amount_cents)}</em></button>`).join('')
+ const evidence=events.map(e=>line('At '+e.arrival_seconds+'s · '+e.event_status,usd(e.amount_cents))).join('')
+ const steps=[['Bank','Deposit started'],['Check',w[2]],['Wallet',r.already_credited?'Credited':'No credit yet']]
+ return `<div class="grid"><section class="copy"><div class="over">Case 0${index+1} / ${cases[index][1]}</div>
+ <h1>Where’s<br>my money<span>?</span></h1>
+ <h2>${w[0]}.</h2><p>${w[1]}</p>
+ <div class="actions"><button class="btn dark" data-time="${time===60?180:60}">${time===60?'Jump to 3 min →':'← Back to 1 min'}</button><button class="more" data-explain>Why this decision?</button></div>
+ </section><figure class="hero"><svg id="coin" viewBox="0 0 1200 900" tabindex="0" aria-label="A rotating coin. Drag horizontally or use the arrow keys."></svg>
+ <div class="stamp"><small>Deposit / USD</small><b>${usd(c.amount_cents)}</b></div>
+ <figcaption class="caption">Fig. 0${index+1} / Drag to turn the coin <button id="spin"></button></figcaption></figure></div>
+ <div class="journey">${steps.map(([k,v],i)=>`<div class="step ${i===0||r.already_credited?'done':i===1?'active':''}"><i>${i===0||r.already_credited?'✓':i+1}</i><div><small>${k}</small><b>${v}</b></div></div>`).join('')}
+ <div class="switch">${[60,180].map(t=>`<button data-time="${t}" aria-pressed="${time===t}" class="${time===t?'on':''}">${t/60} min</button>`).join('')}</div></div>
+ <div class="section row"><h2>Try another payment<span class="hot">.</span></h2><button data-replay class="more">${playing?'Stop replay':'Replay this case →'}</button></div>
+ <div class="list">${list}</div>
+ <details><summary>Inside the decision · ${events.length} payment update${events.length===1?'':'s'}</summary>${line('Transaction ID',c.transaction_id)}${line('Policy decision',r.decision)}${evidence||'<p>No payment messages arrived in this window.</p>'}${forecast?line('Forecast with sample inputs',forecast.confidence_percentage+'% · '+forecast.recommendation):''}<p>A forecast cannot authorize a credit.</p><ol>${r.investigation_trace.map(s=>'<li>'+esc(s)+'</li>').join('')}</ol></details>`+
+ cards([['Transactions',num(stats.total_transactions)],['Payment messages',num(stats.payment_events)],['Waiting for review',num(stats.pending_approvals)],['Credits recorded',num(stats.ledger_credits)]])
+}
+const refresh='<button class="btn" data-refresh>Refresh</button>'
+function ledger(l,a){return intro('Where did the money go?','Every credit has two matching entries. Together they should add up to zero.',refresh)+
+ `<div class="pair"><section class="panel pad"><span class="over">Ledger check</span><h2>${l.ledger_status==='BALANCED'?'Both sides match':'Check the ledger'}</h2>${line('Credits',l.total_credits)+line('Total credited',usd(Math.round(l.total_credited_usd*100)))+line('Entries',l.total_ledger_entries)+line('Difference',usd(l.net_balance_cents))+line('Unbalanced payments',l.unbalanced_transactions)}</section>
+ <section class="panel pad"><span class="over">Audit history</span><h2>Recent actions</h2>${a.logs.map(x=>line(x.action,String(x.transaction_id).slice(0,8)+'…')).join('')||'<p>No actions yet.</p>'}</section></div>`}
+function performancePage(m,b,r){
+ const s=b.summary
+ return intro('How well did it work?','The rules and the prediction model have different tests. All data is simulated.',refresh)+
+ `<div class="pair"><section class="panel pad"><span class="over">Local rule checks</span>${s?`<h2>${num(s.passed)} of ${num(s.total)} checks passed</h2><p>Each deposit is checked at one minute and three minutes.</p>${line('Median response',s.median_ms+' ms')+line('95th percentile',s.p95_ms+' ms')+line('Ledger summary unchanged',s.ledger_summary_unchanged?'Yes':'No')+line('Ledger balanced',s.ledger_balanced?'Yes':'No')}<small>${esc(b.file)}</small>`:'<p>Run the Step 19 benchmark to see a report.</p>'}</section>
+ <section class="panel pad"><span class="over">Prediction model</span><h2>${esc(m.model)}</h2><p>Measured on held-out synthetic examples.</p>${Object.entries(m).filter(([k,v])=>k!=='model'&&typeof v==='number').map(([k,v])=>line(k.replaceAll('_',' '),k==='accuracy'?(100*v).toFixed(2)+'%':v.toFixed(4))).join('')}</section></div>
+ <section class="panel pad" style="margin-top:18px"><h2>${num(r.total_investigated)} deposits after 3 minutes</h2><p>Ready for review means the evidence passed checks. A credit still needs approval.</p>${Object.entries(r.decisions).map(([k,v])=>line(({READY_FOR_CREDIT:'Ready for review',MANUAL_REVIEW:'Check the amount',ESCALATE:'Needs help',DUPLICATE_DETECTED:'Repeated messages'})[k]||k,num(v))+'<div class="bar"><i style="width:'+100*v/Math.max(1,r.total_investigated)+'%"></i></div>').join('')}</section>`
+}
+function stop(){clearTimeout(timer);playing=false}
+function fail(){stop();$('#main').innerHTML=intro('Couldn’t load the simulation','Check that the showcase server and Docker are running, then try again.',refresh)}
+async function draw(){
+ const n=++seq;clearTimeout(timer)
+ $('nav').innerHTML=tabs.map((x,i)=>`<button data-tab="${i}" class="${tab===i?'on':''}" aria-pressed="${tab===i}">${x}</button>`).join('')
+ $('#main').setAttribute('aria-busy','true')
+ try{
+ let html
+ if(tab===0){
+ const [data,d]=await Promise.all([api('/lab/samples'),api('/dashboard')]);if(n!==seq)return
+ samples=data.cases;stats=d
+ const c=samples.find(x=>x.scenario===cases[index][0])
+ const res=await api('/investigate/'+c.transaction_id+'?cutoff_seconds='+time,{latency_ms:450,failed_checks:1,retry_count:1,queue_size:100,provider_health:85})
+ if(n!==seq)return
+ html=story(res.result,c)
+ }else if(tab===1)html=ledger(...await Promise.all([api('/ledger/summary'),api('/audit-logs?limit=8')]))
+ else html=performancePage(...await Promise.all([api('/model/metrics'),api('/lab/latest-benchmark'),api('/reconciliation?cutoff_seconds=180')]))
+ if(n!==seq)return
+ $('#main').innerHTML=html
+ if(tab===0){coin();if(window.scrollY>350)window.scrollTo(0,0)}
+ if(playing)timer=setTimeout(()=>{playing=false;time=180;draw()},3500)
+ }catch(e){if(n===seq)fail()}finally{if(n===seq)$('#main').removeAttribute('aria-busy')}
+}
+document.addEventListener('click',async e=>{
+ const b=e.target.closest('button[data-tab],button[data-case],button[data-time],button[data-refresh],button[data-explain],button[data-replay]');if(!b)return
+ if($('#main').hasAttribute('aria-busy')&&!b.hasAttribute('data-tab'))return
+ const d=b.dataset,was=playing;stop()
+ if('tab'in d)tab=+d.tab
+ if('case'in d){index=+d.case;time=60}
+ if('time'in d)time=+d.time
+ if('replay'in d&&!was){time=60;playing=true}
+ if('explain'in d){
+ const c=samples.find(x=>x.scenario===cases[index][0])
+ const dialog=$('#help');dialog.querySelector('h2').textContent='Why this decision?'
+ $('#explanation').textContent='Checking payment records…';dialog.showModal()
+ if(was)draw()
+ try{const v=await api('/lab/brief/'+c.transaction_id+'?cutoff_seconds='+time,{})
+ $('#explanation').textContent=[v.summary,...v.evidence,v.next_step].join(' ')}catch{$('#explanation').textContent='Evidence unavailable. Please retry.'}return}
+ draw()
+})
+$('#main').textContent='Loading payment stories…';draw()
+</script></html>

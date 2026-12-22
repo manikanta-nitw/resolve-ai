@@ -1,0 +1,36 @@
+.venv/
+.env
+__pycache__/
+*.pyc
+data/*.csv
+.vscode/
+*.log
+# RESOLVE AI - Security
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.toml
+credentials.json
+
+# Virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated artifacts
+*.pkl
+*.joblib
+*.onnx
+*.log
+*.db
+*.sqlite
+data/
+reports/
+
+# Editor files
+.vscode/
+.idea/
