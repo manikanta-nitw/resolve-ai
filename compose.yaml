@@ -15,3 +15,15 @@ services:
     depends_on:
       db:
         condition: service_healthy
+  console:
+    build: .
+    command: ["uvicorn", "service:app", "--host", "0.0.0.0", "--port", "8000"]
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      DATABASE_URL: postgresql://postgres:local_demo@db:5432/postgres
+      RESOLVE_API_KEY: ${RESOLVE_API_KEY:-}
+      RESOLVE_MODEL: ${RESOLVE_MODEL:-gpt-4o-mini}
+    depends_on:
+      db:
+        condition: service_healthy

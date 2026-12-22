@@ -2,6 +2,6 @@ FROM python:3.12-slim
 WORKDIR /app
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
-COPY baseline.py triage.py test_triage.py trace.py resolve.py schema.sql test_resolve.py ./
+COPY *.py schema.sql index.html app.js ./
 USER 10001
 CMD ["python", "resolve.py"]

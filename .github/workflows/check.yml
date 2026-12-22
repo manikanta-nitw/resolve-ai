@@ -28,3 +28,6 @@ jobs:
       - run: python baseline.py
       - run: python triage.py
       - run: docker compose run --build --rm lab python trace.py
+      - run: docker compose up -d --build console
+      - run: curl --retry 10 --retry-connrefused --retry-delay 2 -fsS http://localhost:8000/api/cases
+      - run: docker compose down -v
