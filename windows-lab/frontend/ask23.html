@@ -1,0 +1,50 @@
+<style>
+#qa{width:min(580px,94vw);max-height:90vh;overflow:auto}#qa h2{margin:14px 0 8px}#qa .prompts{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+#qa .prompts button{border:1px solid var(--line);border-radius:22px;padding:8px 12px;font-size:14px}
+#qa textarea{display:block;width:100%;background:#fffef8;border:1px solid #959582;padding:14px;border-radius:12px;resize:vertical;font:16px Arial;margin:8px 0}
+#qa label,#qa li{font-size:14px}#qa p{color:var(--ink)}#qa ul{padding-left:18px}#qa button:disabled{opacity:.5}#qa .notice{border-left:3px solid var(--hot);padding-left:14px}
+</style>
+<dialog id="qa" aria-labelledby="qaTitle">
+<div class="row"><small id="qcase"></small><button id="qclose">Close ×</button></div>
+<h2 id="qaTitle">Ask Resolve<span class="hot">.</span></h2>
+<small>Read only · Simulated deposit</small>
+<div class="prompts"><button>What evidence is missing?</button><button>Does the amount match?</button><button>Explain the forecast</button><button>What happens next?</button></div>
+<form id="qform"><label for="qinput">Your question</label>
+<textarea id="qinput" rows="2" maxlength="300" minlength="2" required placeholder="Why is my payment waiting?"></textarea>
+<label><input id="qpaid" type="checkbox"> Optional paid OpenAI topic matching</label>
+<div class="actions"><button class="btn dark" id="qsend">Ask →</button><small>Local by default</small></div></form>
+<div aria-live="polite"><p id="qanswer" class="notice"></p><small id="qsource"></small><ul id="qrefs"></ul></div>
+</dialog>
+<script>
+(()=>{
+const box=$('#qa'),field=$('#qinput'),paid=$('#qpaid'),answer=$('#qanswer'),source=$('#qsource'),refs=$('#qrefs'),send=$('#qsend')
+let id,seconds,version=0
+function clear(){answer.textContent='';source.textContent='';refs.replaceChildren()}
+document.addEventListener('click',e=>{
+ if(!e.target.closest('#askCase')||$('#main').getAttribute('aria-busy')==='true')return
+ stop()
+ const replay=$('[data-replay]');if(replay)replay.textContent='Replay this case →'
+ id=samples.find(x=>x.scenario===cases[index][0]).transaction_id;seconds=time
+ $('#qcase').textContent=cases[index][1]+' / '+seconds+'s'
+ clear();field.value='';paid.checked=false;send.disabled=false;box.showModal();field.focus()
+})
+$('#qclose').onclick=()=>box.close()
+box.onclose=()=>{version++}
+box.querySelectorAll('.prompts button').forEach(b=>b.onclick=()=>{if(!send.disabled){field.value=b.textContent;$('#qform').requestSubmit()}})
+$('#qform').onsubmit=async e=>{
+ e.preventDefault()
+ const question=field.value.trim()
+ if(question.length<2||send.disabled)return
+ if(paid.checked&&!confirm('Send your question text to OpenAI for potentially billable topic matching? Do not include any personal information.'))return
+ const v=++version;clear();send.disabled=true;field.readOnly=true;answer.textContent='Checking the selected case…'
+ try{
+ const r=await api('/lab/ask/'+id,{question,seconds,external:paid.checked})
+ if(v!==version)return
+ answer.textContent=r.answer;source.textContent=r.source+' · '+r.topic
+ for(const fact of r.citations){const li=document.createElement('li');li.textContent=fact;refs.append(li)}
+ }catch{if(v===version)answer.textContent='Could not load an answer. Turn off paid matching and check the local server.'}
+ finally{if(v===version){send.disabled=false;field.readOnly=false}}
+}
+box.addEventListener('close',()=>{field.readOnly=false})
+})()
+</script>

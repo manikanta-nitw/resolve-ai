@@ -52,7 +52,15 @@ The [separate reconciliation replay](DAY1.md) starts with 10,000 fictional depos
 
 In a [separate Windows lab](docs/windows-lab.md), six concurrent requests returned the same approval ID. Six overlapping approval attempts then produced **one approved credit, five blocked retries and two balanced entries**. The original ledger summary stayed unchanged.
 
-That lab uses a different schema, a five-feature model and a separate test suite. Its 120 regression checks and six-session test are documented as companion results. This repository’s runnable implementation uses the two-feature forecast and two-worker test linked above.
+[Run the Windows lab](windows-lab/README.md) · [Inspect the approval function](windows-lab/database/approval_schema.sql) · [Reproduce the race](windows-lab/tests/check_step24.py)
+
+| Choose a version | What to try | Where state lives |
+| --- | --- | --- |
+| [Public Streamlit app](https://resolve-ai-manikanta.streamlit.app/) | Compare two decisions on the same one-cent discrepancy | Visitor session |
+| [Root Docker lab](#run-locally) | Test the two-feature forecast and two concurrent workers | PostgreSQL |
+| [Windows lab](windows-lab/) | Ask about a delayed deposit, compare five-feature forecasts and race six approvals | Separate PostgreSQL schema and Redis cache |
+
+The Windows run passed 120 scenario checks. Those checks measure expected workflow decisions on synthetic cases. Forecast quality is reported separately in the [evaluation notes](docs/windows-lab.md).
 
 ## Run the Streamlit edition
 
@@ -68,7 +76,7 @@ python -m streamlit run streamlit_demo/app.py
 
 For Streamlit Community Cloud, choose branch `main` and entrypoint `streamlit_demo/app.py`. No secrets are needed. Leave `RESOLVE_API_KEY` unset.
 
-[Add the modular Windows lab from VS Code](docs/windows-upload.md)
+[Set up the Windows lab in VS Code](windows-lab/README.md)
 
 ## Run locally
 
